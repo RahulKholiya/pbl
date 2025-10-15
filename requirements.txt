@@ -1,0 +1,20 @@
+# requirements.txt
+
+# Backend
+fastapi
+uvicorn[standard]
+pydantic
+
+# Frontend
+streamlit
+
+# AI Core & Data
+google-generativeai
+faiss-cpu
+langchain
+langchain-community
+langchain-google-genai
+langchain-text-splitters
+python-dotenv
+tiktoken
+pypdf
